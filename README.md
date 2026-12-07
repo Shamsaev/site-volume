@@ -50,8 +50,3 @@ npx web-ext build          # zip для AMO
   `HTMLMediaElement.prototype.play` в мире страницы (`wrappedJSObject` / `exportFunction`).
 - Режим «по вкладке» в дополнение к «по сайту».
 - Горячие клавиши (`commands`) для ±10 %.
-
-## Публикация
-
-`npx web-ext build` → загрузить zip на addons.mozilla.org (можно unlisted — тогда только подпись,
-без каталога). ID в манифесте: `site-volume@shamsaev`, поменяй при желании до первой загрузки.
